@@ -1,6 +1,6 @@
 # DevOps Capstone Project
 
-[Build Status](https://github.com/andwex55-ship-it/ci-cd-final-project/actions/workflows/ci-build.yaml/badge.svg)
+![Build Status](https://github.com/andwex55-ship-it/ci-cd-final-project/actions/workflows/ci-build.yaml/badge.svg)
 
 This repository contains the template to be used for the Final Project for the Coursera course **CI/CD Tools and Practices**.
 
